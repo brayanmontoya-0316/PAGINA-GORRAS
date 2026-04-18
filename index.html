@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gorras Store - Catalogo</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body data-page="tienda">
+  <div class="pagina pagina-tienda">
+    <header class="cabecera">
+      <div class="contenedor fila cabecera-fila">
+        <a href="index.html" class="logo">Gorras<span>Store</span></a>
+        <nav class="menu" id="navMain">
+          <a href="#catalogo" class="menu-link">Catalogo</a>
+        </nav>
+        <a href="carrito.html" class="btn-carrito">
+          <svg class="icono" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-.75 1.36c-.12.22-.19.47-.19.75 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.04-.12L8.1 13h7.45c.75 0 1.41-.42 1.75-1.03l3.58-6.49c.05-.09.08-.2.08-.31 0-.41-.34-.75-.75-.75H5.21L4.27 2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z" />
+          </svg>
+          <span>Carrito</span>
+          <span class="badge" id="cantidadCarrito">0</span>
+        </a>
+        <button type="button" class="btn-menu" id="btnMenu" aria-expanded="false" aria-controls="navMain">Menu</button>
+      </div>
+    </header>
+
+    <main class="contenedor">
+      <section class="hero">
+        <h1>Gorras para el dia a dia</h1>
+        <p class="texto-suave">Cuatro estilos que podras usar en tu dia a dia.</p>
+      </section>
+
+      <section id="catalogo">
+        <h2>Productos</h2>
+        <p class="texto-suave">Estilos clasicos que te gustaran.</p>
+
+        <div class="pestanas" role="tablist">
+          <button type="button" class="btn-pestana activa" role="tab" aria-selected="true" aria-controls="panel-beisbolera">Beisbolera</button>
+          <button type="button" class="btn-pestana" role="tab" aria-selected="false" aria-controls="panel-planas">Planas</button>
+          <button type="button" class="btn-pestana" role="tab" aria-selected="false" aria-controls="panel-camioneras">Camioneras</button>
+          <button type="button" class="btn-pestana" role="tab" aria-selected="false" aria-controls="panel-cerrada">Cerrada</button>
+        </div>
+
+        <div id="panel-beisbolera" class="panel activo" role="tabpanel" data-categoria="beisbolera"></div>
+        <div id="panel-planas" class="panel" role="tabpanel" hidden data-categoria="planas"></div>
+        <div id="panel-camioneras" class="panel" role="tabpanel" hidden data-categoria="camioneras"></div>
+        <div id="panel-cerrada" class="panel" role="tabpanel" hidden data-categoria="cerrada"></div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">Gorras Store 2026.</div>
+    </footer>
+  </div>
+  <script src="js/carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carrito - Gorras Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body data-page="carrito">
+  <div class="pagina">
+    <header class="cabecera">
+      <div class="contenedor fila cabecera-fila">
+        <a href="index.html" class="logo">Gorras<span>Store</span></a>
+        <a href="index.html" class="link-volver">Volver a la tienda</a>
+      </div>
+    </header>
+
+    <main class="contenedor carrito">
+      <div class="titulo-carrito">
+        <div class="fila">
+          <svg class="icono" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-.75 1.36c-.12.22-.19.47-.19.75 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.04-.12L8.1 13h7.45c.75 0 1.41-.42 1.75-1.03l3.58-6.49c.05-.09.08-.2.08-.31 0-.41-.34-.75-.75-.75H5.21L4.27 2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z" />
+          </svg>
+          <h1>Tu carrito</h1>
+        </div>
+        <p class="texto-suave"><span id="cantidadTitulo">0</span> articulos</p>
+      </div>
+
+      <div id="carritoVacio" class="vacio">
+        <p><strong>El carrito esta vacio</strong></p>
+        <p class="texto-suave">Cuando anadas productos desde el catalogo, apareceran aqui.</p>
+        <a href="index.html" class="btn-principal">Ir a la tienda</a>
+      </div>
+
+      <div id="carritoConProductos" class="carrito-grid oculto">
+        <ul id="listaCarrito" class="lista-carrito"></ul>
+        <aside class="resumen">
+          <h2>Resumen</h2>
+          <p><span>Subtotal</span> <strong id="txtSubtotal">$0</strong></p>
+          <p class="total"><span>Total</span> <strong id="txtTotal">$0</strong></p>
+          <button type="button" class="btn-finalizar" disabled>Finalizar compra</button>
+          <button type="button" class="btn-vaciar" id="btnVaciar">Vaciar carrito</button>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">Gorras Store 2026.</div>
+    </footer>
+  </div>
+  <script src="js/carrito.js"></script>
+</body>
+</html>
